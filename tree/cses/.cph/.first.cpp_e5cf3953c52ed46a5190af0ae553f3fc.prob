@@ -1,0 +1,1 @@
+{"name":"Local: first","url":"c:\\Desktop\\DSA\\tree\\cses\\first.cpp","tests":[{"id":1750613725203,"input":"10\n1 1 1 1 1 1 1 1 1","output":"9 0 0 0 0 0 0 0 0 0 "}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Desktop\\DSA\\tree\\cses\\first.cpp","group":"local","local":true}

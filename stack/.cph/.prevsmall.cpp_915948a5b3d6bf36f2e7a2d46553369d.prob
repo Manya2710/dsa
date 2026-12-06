@@ -1,0 +1,1 @@
+{"name":"Local: prevsmall","url":"c:\\Desktop\\DSA\\stack\\prevsmall.cpp","tests":[{"id":1750280473597,"input":"3\n5\n0 1 2 3 8\n3\n3 2 1\n4\n1 2 3 4","output":"-1 0 1 2 3\n-1 -1 -1 \n-1 1 2 3 "}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Desktop\\DSA\\stack\\prevsmall.cpp","group":"local","local":true}

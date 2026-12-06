@@ -1,0 +1,1 @@
+{"name":"Local: lcs","url":"c:\\Desktop\\DSA\\dp\\lcs.cpp","tests":[{"id":1741711056307,"input":"axyb\nabyxb\n","output":"ayb"},{"id":1741718070014,"input":"abracadabra\navadakedavra\n","output":"aaadara\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Desktop\\DSA\\dp\\lcs.cpp","group":"local","local":true}
