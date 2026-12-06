@@ -1,6 +1,6 @@
 #include <bits/stdc++.h>
 using namespace std;
-
+// first comment
 int main(){
     int ans=0;
     vector<int> arr={10,10,10};
