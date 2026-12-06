@@ -1,1 +1,0 @@
-{"name":"Local: solution","url":"c:\\Desktop\\DSA\\graph\\solution.cpp","tests":[{"id":1740667547307,"input":"7\n0\n5\n15\n42\n1337\n17101997\n998244353\n","output":"1\n3\n4\n9\n270\n3420402\n199648872\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Desktop\\DSA\\graph\\solution.cpp","group":"local","local":true}
