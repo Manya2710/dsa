@@ -1,0 +1,1 @@
+{"name":"Local: sol","url":"c:\\Desktop\\DSA\\stack\\sol.cpp","tests":[{"id":1752242689982,"input":"5 2\n1 2 1\n2 5 1","output":"3 0"},{"id":1752242924293,"input":"4 2\n1 3 1\n2 4 2","output":"1 3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Desktop\\DSA\\stack\\sol.cpp","group":"local","local":true}

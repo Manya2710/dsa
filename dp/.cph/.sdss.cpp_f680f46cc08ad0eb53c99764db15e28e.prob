@@ -1,0 +1,1 @@
+{"name":"Local: sdss","url":"c:\\Desktop\\DSA\\dp\\sdss.cpp","tests":[{"id":1738770366353,"input":"3\naccd\ncd\nabcd\ned\naaaabbb\naa","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Desktop\\DSA\\dp\\sdss.cpp","group":"local","local":true}
